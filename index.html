@@ -6,7 +6,6 @@
   <title>Adelina Zivanna | Portfolio </title>
   <meta name="description" content="Portfolio Adelina Zivanna – Web Developer & UI/UX Designer. Karya, skill, dan kontak (Instagram, WhatsApp, GitHub)." />
 
-  <!-- Menghubungkan font Poppins dari Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -28,7 +27,6 @@
     body { font-family: 'Poppins', sans-serif; color: #fff; background: linear-gradient(180deg, var(--dark) 0%, var(--primary) 100%); min-height: 100vh; overflow-x: hidden; }
     img { display: block; max-width: 100%; height: auto; }
 
-    /* Ocean background */
     .ocean { position: fixed; inset: auto 0 0 0; height: 28vh; background: var(--secondary); opacity: .28; z-index: -2; animation: swell 10s ease-in-out infinite; }
     .wave { position: absolute; top: -100px; left: 0; width: 200%; height: 100px; background-size: 1000px 100px; }
     .wave1 { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" fill="%2300a8ff"/></svg>'); animation: wave 15s linear infinite; opacity: .5; }
@@ -37,11 +35,9 @@
     @keyframes wave { from { margin-left: 0; } to { margin-left: -1000px; } }
     @keyframes swell { 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-16px);} }
 
-    /* Layout */
     .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
     section { padding: 96px 0; }
 
-    /* Header */
     header { position: fixed; inset: 0 0 auto 0; background: rgba(0,20,40,.72); backdrop-filter: blur(10px); z-index: 1000; transition: var(--transition); border-bottom: 1px solid rgba(255,255,255,.08); }
     header.scrolled { padding: 6px 0; box-shadow: 0 6px 24px rgba(0,0,0,.25); background: rgba(0,20,40,.9); }
     .nav { display: flex; justify-content: space-between; align-items: center; height: 68px; }
@@ -138,8 +134,6 @@
   color: #00c6ff;
 }
 
-
-    /* About */
     .section-title { text-align: center; font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 48px; position: relative; }
     .section-title::after { content: ""; position: absolute; left: 50%; transform: translateX(-50%); bottom: -12px; width: 84px; height: 4px; background: var(--secondary); border-radius: 2px; }
     .about { display: grid; grid-template-columns: repeat(12, 1fr); gap: 28px; align-items: center; }
@@ -150,7 +144,6 @@
     .skills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
     .chip { padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(0,168,255,.35); background: rgba(0,168,255,.14); font-size: .9rem; }
 
-    /* Projects */
     .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
     .card { background: var(--glass); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; overflow: hidden; transition: var(--transition); backdrop-filter: blur(10px); box-shadow: 0 10px 30px rgba(0,0,0,.18); }
     .card:hover { transform: translateY(-8px); box-shadow: 0 18px 38px rgba(0,168,255,.2); }
@@ -165,7 +158,6 @@
     .link { color: var(--secondary); text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
     .link:hover { color: var(--light); }
 
-    /* Contact */
     .contact-wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 26px; align-items: start; }
     .contact-card { background: var(--glass); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; padding: 20px; display: flex; gap: 14px; align-items: center; transition: var(--transition); }
     .contact-card:hover { transform: translateY(-4px); }
@@ -176,7 +168,6 @@
     .cta { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,.14); text-decoration: none; font-weight: 600; color: #fff; transition: var(--transition); }
     .cta:hover { transform: translateY(-2px); border-color: rgba(0,168,255,.6); box-shadow: 0 10px 24px rgba(0,168,255,.18); }
 
-    /* Map Section */
     .map-section { padding: 60px 0; }
     .map-container { 
       background: var(--glass); 
@@ -205,14 +196,12 @@
       margin-bottom: 20px;
     }
 
-    /* Footer */
     footer { background: rgba(0,20,40,.9); padding: 10px 0 20px; text-align: center; border-top: 1px solid rgba(255,255,255,.08); }
     .foot-links { display: flex; justify-content: center; gap: 16px; margin: 12px 0 18px; }
     .social { width: 40px; height: 40px; border-radius: 50%; display: inline-grid; place-items: center; background: rgba(255,255,255,.08); color: #fff; text-decoration: none; transition: var(--transition); }
     .social:hover { background: var(--secondary); transform: translateY(-4px); }
     .copyright { color: #cfeaff; font-size: .92rem; opacity: .86; }
 
-    /* Responsive */
     @media (max-width: 992px){ .hero-inner{ grid-template-columns: 1fr; text-align:center } .buttons{ justify-content:center } .hero-art{ max-width: 520px; margin: 0 auto; opacity:.85 } }
     @media (max-width: 768px){ 
       .hamburger{ display:block } 
@@ -226,14 +215,11 @@
   </style>
 </head>
 <body>
-  <!-- Ocean BG -->
   <div class="ocean" aria-hidden="true">
     <div class="wave wave1"></div>
     <div class="wave wave2"></div>
     <div class="wave wave3"></div>
   </div>
-
-  <!-- Header -->
   <header id="top">
     <div class="container nav">
       <a href="#top" class="logo" aria-label="Beranda Adelina"><i class="fas fa-water"></i>Portfolio</a>
@@ -246,7 +232,6 @@
           <li><a href="#location" class="nav-link">Location</a></li>
         </ul>
       </nav>
-       <!-- Menu hamburger untuk mobile -->
       <div class="hamburger" id="hamburger" aria-label="Buka menu" aria-controls="navMenu" aria-expanded="false">
         <div class="bar"></div>
         <div class="bar"></div>
@@ -255,7 +240,6 @@
     </div>
   </header>
 
-<!-- Hero Section -->
 <section class="hero">
   <div class="hero-content">
     <h1>Hi, I’m <span class="highlight">Adelina Zivanna Dopael Pakpahan</span> 👋</h1>
@@ -272,8 +256,6 @@
   </div>
 </section>
 
-
-  <!-- About -->
   <section id="about" aria-label="Tentang Saya">
     <div class="container">
       <h2 class="section-title">About Me</h2>
@@ -297,12 +279,10 @@
     </div>
   </section>
 
-  <!-- Projects -->
   <section id="projects" aria-label="Proyek">
     <div class="container">
       <h2 class="section-title">My Projects</h2>
       <div class="projects-grid">
-<!-- Project 1 -->
 <article class="card">
   <div class="thumb">
     <img alt="To-Do List App" src="todolist.png" />
@@ -315,17 +295,12 @@
       <span class="tag">CSS</span>
       <span class="tag">JavaScript</span>
     </div>
-    <!-- Ganti href dengan link project kamu -->
     <a class="link" href="project1/index.html" target="_blank" rel="noopener">
       <span>View Project</span>
       <i class="fa-solid fa-arrow-right"></i>
     </a>
   </div>
 </article>
-
-
-
-        <!-- Project 2 -->
         <article class="card">
           <div class="thumb">
             <img alt="Snake Game" src="wormms.jpg" />
@@ -342,7 +317,6 @@
           </div>
         </article>
 
-        <!-- Project 3 -->
         <article class="card">
           <div class="thumb">
             <img alt="Google Drive Clone" src="googl4.png" />
@@ -361,7 +335,6 @@
           </div>
         </article>
 
-        <!-- Project 4 -->
 <article class="card">
   <div class="thumb">
     <img alt="ExpenseTracker" src="exxxx.png" />
@@ -374,7 +347,6 @@
       <span class="tag">CSS</span>
       <span class="tag">JavaScript</span>
     </div>
-    <!-- Ganti href dengan link project kamu -->
     <a class="link" href="project4/index.html" target="_blank" rel="noopener">
       <span>View Project</span>
       <i class="fa-solid fa-arrow-right"></i>
@@ -382,7 +354,6 @@
   </div>
 </article>
 
-<!-- Project 5 -->
 <article class="card">
   <div class="thumb">
     <img alt="Flappy-Bird App" src="Flappynew.jpeg" />
@@ -395,7 +366,6 @@
       <span class="tag">CSS</span>
       <span class="tag">JavaScript</span>
     </div>
-    <!-- Ganti href dengan link project kamu -->
     <a class="link" href="project5/index.html" target="_blank" rel="noopener">
       <span>View Project</span>
       <i class="fa-solid fa-arrow-right"></i>
@@ -403,7 +373,6 @@
   </div>
 </article>
 
-<!-- Project 6 -->
 <article class="card">
   <div class="thumb">
     <img alt="Clock App" src="jam.jpg" />
@@ -416,7 +385,6 @@
       <span class="tag">CSS</span>
       <span class="tag">JavaScript</span>
     </div>
-    <!-- Ganti href dengan link project kamu -->
     <a class="link" href="project6/index.html" target="_blank" rel="noopener">
       <span>View Project</span>
       <i class="fa-solid fa-arrow-right"></i>
@@ -428,12 +396,10 @@
     </div>
   </section>
 
-  <!-- Contact (IG, WA, GitHub) -->
   <section id="contact" aria-label="Kontak">
     <div class="container">
       <h2 class="section-title">Contact</h2>
       <div class="contact-wrap">
-        <!-- Instagram -->
         <div class="contact-card">
           <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
           <div>
@@ -445,7 +411,6 @@
             </div>
           </div>
         </div>
-        <!-- WhatsApp -->
         <div class="contact-card">
           <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
           <div>
@@ -457,7 +422,6 @@
             </div>
           </div>
         </div>
-        <!-- GitHub -->
         <div class="contact-card">
           <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
           <div>
@@ -473,7 +437,6 @@
     </div>
   </section>
 
-  <!-- Map Section -->
   <section id="location" class="map-section" aria-label="Lokasi Sekolah">
     <div class="container">
       <h2 class="section-title">My School Location</h2>
